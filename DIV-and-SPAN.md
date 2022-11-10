@@ -7,3 +7,5 @@ div tags are block level elements. All block level elements inherit the width of
 How does Div width behave in case of padding and border in parent elements?
 
 With of DIV will be reduced by padding present in the parent element
+
+
