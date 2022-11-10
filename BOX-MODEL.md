@@ -9,6 +9,7 @@ Fixed : Elements with position: fixed do not adhere to the normal render flow of
 Static : Static is the default position for HTML elements. Elements with position: static are positioned based on the normal flow of the page
 
 Float vs clear
+The float CSS property places an element on the left or right side of its container, allowing text and inline elements to wrap around it. The element is removed from the normal flow of the page, though still remaining a part of the flow (in contrast to [absolute positioning]
 
 
 Inline vs Block vs Inline Block
