@@ -13,3 +13,10 @@ The float CSS property places an element on the left or right side of its contai
 
 
 Inline vs Block vs Inline Block
+
+Inline elements: Does not start on the new line, does not take height and width attributes
+Block elements: Starts on new line and take height and width attributes
+Inline block elements: Does not start on the new line and take height and width attributes.
+
+
+
