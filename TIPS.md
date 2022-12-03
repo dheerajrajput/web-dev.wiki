@@ -7,3 +7,4 @@ By default, box-sizing is set to the value of content-box. This means that any h
 To achieve the layout on the right, you’ll need to establish something called a block formatting context for the media body. A block formatting context (sometimes called a BFC) is a region of the page in which elements are laid out. A block formatting context itself is part of the surrounding document flow, but it isolates its contents from the outside context. This isolation does three things for the element that establishes the BFC:
 
 https://lucybain.com/blog/2015/css-block-formatting-context/ 
+https://medium.com/@ritz078/block-formatting-contexts-in-css-3a9555355019
