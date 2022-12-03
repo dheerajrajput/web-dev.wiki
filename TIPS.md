@@ -8,3 +8,6 @@ To achieve the layout on the right, you’ll need to establish something called 
 
 https://lucybain.com/blog/2015/css-block-formatting-context/ 
 https://medium.com/@ritz078/block-formatting-contexts-in-css-3a9555355019
+
+
+ an adjacent sibling combinator, which is a method similar to the lobotomized owl from
