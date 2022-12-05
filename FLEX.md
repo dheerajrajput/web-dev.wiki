@@ -1,0 +1,2 @@
+Question: If we declare layout as flex then what happens to the flex items, whether they will behave as inline or block elements?
+Answer: By default flex items act as inline items to make them as block elements we need to use the flex basis property.
