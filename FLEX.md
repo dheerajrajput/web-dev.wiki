@@ -6,4 +6,6 @@ Question: Does flex ignores the width if wrap is not declared?
 
 Answer: Yes, If wrap is not declared then it will put all the blocks **in one row** and assigns the width by dividing the total width/(no of flex items)
 
-Question: 
+Question: Flex grow takes up the empty space but what does flex shrink does?
+
+When we reduce the size of the window then flex shrink will reduce the size of the flex item. This only works if flex grow is not declared.
