@@ -1,6 +1,9 @@
-Positioning
+Positioning:
 
-Relative : Static is the default position for HTML elements. Elements with position: static are positioned based on the normal flow of the page. you set values for the top, right, bottom, and/or left properties. 
+static : Static positioning is the default positioning model for elements. They are displayed in the page where they rendered as part of normal HTML flow. Statically positioned elements don't obey left, top, right and bottom rules:
+
+Relative positioning allows you to specify a specific offset (left, top etc) which is relative to the element's normal position in HTML flow. So if I have a textbox inside a div I could apply relative positioning on the textbox to have it display at specific place relative to where it would normally be placed within the div:
+
 
 Absolute :  With position: absolute, an element ignores the normal document flow. However, instead of being positioned relative to the viewport (like with position: fixed), it’s positioned relative to the nearest positioned ancestor (a positioned ancestor is any element with a position value besides static, the default).
 
